@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* الصفحة */
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center; /* يوسّط العنصر تمامًا */
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to top left, blueviolet 45%, aqua 100%);
+    padding: 20px; /* يعطي مساحة عند الشاشات الصغيرة */
+}
+
+/* الكارت */
+.for {
+    width: 90%;           /* العرض يتغير حسب حجم الشاشة */
+    max-width: 500px;     /* لا يزيد عن 600px */
+    min-width: 320px;     /* لا يقل عن 320px */
+    aspect-ratio: 3/4;    /* يحافظ على نسبة الطول للعرض */
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* العنوان */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.title h1 {
+    font-size: 2rem;
+    color: #333;
+}
+
+/* الحقول */
+.hello {
+    margin-bottom: 16px;
+}
+
+.hello div {
+    margin-bottom: 6px;
+    font-size: 1rem;
+    color: #444;
+}
+
+.hello input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.hello input:focus {
+    border-color: blueviolet;
+    outline: none;
+    box-shadow: 0 0 5px rgba(138,43,226,0.3);
+}
+
+/* forgot password */
+.forgot {
+    text-align: right;
+    font-size: 13px;
+    margin-bottom: 16px;
+    color: #555;
+    cursor: pointer;
+}
+
+/* زرار */
+.login {
+    text-align: center;
+    margin-top: auto; /* يجعل الزر في أسفل الفورم عند كبر الطول */
+}
+
+.login button {
+    display: block;
+    width: 80%;
+    margin: 25px auto;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    color: #fff;
+    cursor: pointer;
+    background: linear-gradient(to right, aqua, blueviolet 60%);
+    transition: 0.3s;
+}
+
+.login button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* النصوص */
+.login p {
+    font-size: 13px;
+    color: #777;
+    margin: 10px 0;
+}
+
+.login span {
+    margin: 0 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.login a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: blueviolet;
+}
+i{
+    font-size: x-large;
+}
+.bxl-facebook-circle{
+    color: blue;
+}
+.bxl-whatsapp-square{
+    color: green;
+}
+.bxl-twitter{
+    color: aqua;
+}
+/* Responsive لمختلف الشاشات */
+@media (max-width: 768px) {
+    .title h1 {
+        font-size: 1.5rem;
+    }
+
+    .login button {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .for {
+        padding: 15px 15px;
+    }
+
+    .hello input {
+        padding: 8px;
+    }
+}
+
+/* للطباعة */
+@media print {
+    body {
+        background: none;
+    }
+
+    .for {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+
+    .login button {
+        background: #333;
+    }
+}
